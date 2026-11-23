@@ -1,0 +1,12 @@
+.box{
+    width:100px;
+    height:100px;
+    background-color: burlywood;
+}
+
+#textArea{
+    margin-top: 20px;
+    border: 1px solid red;
+    width:350px;
+    height:200px;
+}
