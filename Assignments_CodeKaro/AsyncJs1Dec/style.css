@@ -1,0 +1,13 @@
+body{
+    height:98vh;
+    width:98vw;
+}
+.container{
+
+    background-color: grey;
+    border:2px solid blue;
+    padding: 10px;
+    margin:50px auto;
+    width:35%;
+    height:auto;
+}
