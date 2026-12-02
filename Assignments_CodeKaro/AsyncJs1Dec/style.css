@@ -3,11 +3,29 @@ body{
     width:98vw;
 }
 .container{
-
-    background-color: grey;
     border:2px solid blue;
     padding: 10px;
     margin:50px auto;
     width:35%;
     height:auto;
+}
+
+#img{
+    margin:50px;
+    height:360px;
+    width:360px;
+    border:1px solid black;
+}
+#btn{
+    color: white;
+    background-color: rgb(1, 6, 9);
+    font-size: medium;
+    outline: none;
+    border: 1px solid grey;
+    border-radius:13px;
+    padding:5px 10px;
+}
+#btn:hover{
+    background-color: rgb(113, 110, 110);
+    color: black;
 }
