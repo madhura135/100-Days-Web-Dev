@@ -1,0 +1,1 @@
+Given two arrays of student names from two classes, merge them into one array and print the total count.

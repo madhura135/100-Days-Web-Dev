@@ -1,0 +1,2 @@
+// // Explain, in your own words, why shift() and unshift() are generally slower than push() and pop() on large arrays.
+// shift() and unshift() are slower because they force JavaScript to update the index of every single remaining element in the array, whereas push() and pop() only touch the very end.

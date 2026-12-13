@@ -1,0 +1,1 @@
+// Write a function paginate(items, pageNumber, pageSize) that returns the items for a given page using slice().

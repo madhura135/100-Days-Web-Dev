@@ -1,0 +1,1 @@
+Concatenate three arrays in a single call.
