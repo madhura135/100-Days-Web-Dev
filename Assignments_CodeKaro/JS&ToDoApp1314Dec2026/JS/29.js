@@ -1,0 +1,1 @@
+9. Given a nested object { id: 1, address: { city: "Pune", pin: 411001 } }, extract city directly in one destructuring statement.

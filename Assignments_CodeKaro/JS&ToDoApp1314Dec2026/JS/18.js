@@ -1,1 +1,8 @@
-Concatenate three arrays in a single call.
+// Concatenate three arrays in a single call.
+
+let a =[1,2,3,4];
+let b =[5,6,7,8];
+let c =[9,10,11,12];
+
+let mixed = a.concat(b, c);
+console.log(mixed); // [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]

@@ -1,0 +1,1 @@
+8. Give country a default value of "India" when it doesn't exist on the object.

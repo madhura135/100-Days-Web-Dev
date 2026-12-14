@@ -1,0 +1,1 @@
+Given a function that returns [min, max], write code that captures both values directly in the call line.

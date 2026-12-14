@@ -1,0 +1,1 @@
+Convert the string "hello" into an array of characters using spread.

@@ -1,0 +1,1 @@
+Give a default value of "unknown" to a variable when the array has fewer elements than expected.

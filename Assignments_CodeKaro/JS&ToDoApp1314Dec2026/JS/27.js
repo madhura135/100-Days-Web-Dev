@@ -1,0 +1,1 @@
+7. Extract age but rename the variable to userAge.

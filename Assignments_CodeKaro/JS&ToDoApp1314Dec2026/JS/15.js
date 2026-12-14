@@ -1,1 +1,8 @@
-// Write a function paginate(items, pageNumber, pageSize) that returns the items for a given page using slice().
+// From const colors = ["red", "green", "blue"], pull out the first two values into variables first and second.
+
+const colors = ["red", "green", "blue"];
+
+const [first, second] = colors;
+
+console.log(first);  // "red"
+console.log(second); // "green"

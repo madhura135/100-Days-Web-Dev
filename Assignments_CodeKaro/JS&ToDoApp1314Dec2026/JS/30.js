@@ -1,0 +1,1 @@
+10. Write a function that takes an object parameter and destructures it right in the parameter list, e.g. function greet({ name, age }).

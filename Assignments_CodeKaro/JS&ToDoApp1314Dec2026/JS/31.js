@@ -1,0 +1,1 @@
+Use ... to copy [1, 2, 3] into a new array. Then modify the copy and confirm the original is untouched.
