@@ -1,1 +1,9 @@
-Given a function that returns [min, max], write code that captures both values directly in the call line.
+// Objects
+// 6. From const user = { name: "Asha", age: 25, city: "Pune" }, extract name and city.
+
+const user = { name: "Asha", age: 25, city: "Pune" };
+let {name,city}=user;
+console.log(name,city);
+
+
+
