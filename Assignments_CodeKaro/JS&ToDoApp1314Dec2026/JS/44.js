@@ -1,1 +1,0 @@
-// Merge { name: "Ravi", age: 20 } and { age: 25, city: "Pune" }. Predict which age appears in the result, then verify.

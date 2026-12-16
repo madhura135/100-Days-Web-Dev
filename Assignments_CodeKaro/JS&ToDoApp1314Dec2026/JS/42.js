@@ -1,1 +1,0 @@
-// Create an updated copy of a list with one item appended, without mutating the original. This is a common pattern in React state updates.

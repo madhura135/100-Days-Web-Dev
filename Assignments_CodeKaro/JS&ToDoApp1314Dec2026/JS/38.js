@@ -1,1 +1,0 @@
-// Merge three arrays and place a new element between the second and third.
