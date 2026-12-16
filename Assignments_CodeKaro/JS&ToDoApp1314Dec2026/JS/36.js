@@ -1,1 +1,1 @@
-Do the same with an object: pull out name from { name, age, city } and collect the remaining properties into rest.
+// Do the same with an object: pull out name from { name, age, city } and collect the remaining properties into rest.
