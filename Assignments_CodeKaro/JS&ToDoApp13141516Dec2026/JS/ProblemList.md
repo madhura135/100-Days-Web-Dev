@@ -82,3 +82,60 @@ Task queue: Implement a to-do queue using push, shift, unshift and slice to show
 Profile merge: Given a basicInfo object and a contactInfo object, merge them with spread, then destructure name, email and rename phone to mobile.
 Leaderboard: Given an array of scores, show the top 3 using slice, then merge it with a second leaderboard using spread.
 Immutable update: Without using any mutating method, write functions that add, remove and update items in an array.
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+1. Shallow Copy
+Create an object with only primitive values (name, age, city). Make a copy using the spread operator and another using Object.assign. Change a value in each copy and check whether the original changes.
+Create an object with a nested object (e.g. address). Make a shallow copy, change a nested property in the copy, and observe the original. Explain in your own words why it changed.
+Assign an object to a new variable with = (no copying) and compare it with a spread copy. Use === on both to see the difference between copying a reference and creating a new object.
+Make a shallow copy of an array of objects. Change one object's property through the copy and check the original array. Then push a new item into the copy and check again. Explain why one affects the original and the other doesn't.
+Fix the shallow copy problem manually, without JSON or structuredClone: copy a two-level object by spreading the outer object and the nested object separately. Verify that changing the nested value no longer affects the original.
+
+
+2. Deep Copy
+Create a deeply nested object (3 levels). Deep copy it with JSON.parse(JSON.stringify(...)), change the deepest value in the copy, and confirm the original is untouched.
+Do the same using structuredClone(). Compare both approaches on an object containing a Date value. What type does the date have in each copy?
+Create an object containing a function, undefined and a NaN value. Deep copy it with the JSON method and print the result. List which properties were lost or changed.
+Deep copy an array of objects where each object has an array inside it. Modify the inner arrays in the copy and prove the original remains unchanged.
+Write a comparison table (on paper) of spread, Object.assign, JSON method and structuredClone covering: copies nested objects independently?, keeps functions?, keeps dates?, and when you would choose each.
+
+
+3. toSpliced()
+From ["a", "b", "c", "d", "e"], use toSpliced to remove two elements starting at index 1. Print both the new array and the original to confirm the original is not mutated.
+Use toSpliced to insert a new element at index 2 without deleting anything.
+Replace one element in the middle of an array with two new elements in a single toSpliced call.
+Remove the last element and the first element of an array using toSpliced (without pop or shift). Check what happens with a negative start index.
+Build a small "immutable todo list" where adding at a position, removing at a position and replacing at a position are each done with toSpliced. Compare this approach with the older splice and state which one is safer for React-style state updates.
+
+
+4. Rest Operator
+Write a function that accepts any number of numbers and returns their sum using rest parameters.
+Write a function introduce(greeting, ...names) that prints the greeting followed by each name. Test with 0, 1 and 4 names.
+Destructure an array [10, 20, 30, 40, 50] into first, second and others (the remaining values).
+Destructure an object with several properties so that id is pulled out and everything else is collected into a details object. Use it to create a copy of the object without the id property.
+Explain the difference between rest and spread by giving one example of each from your own program, then find out why rest must always be the last element in a parameter list or destructuring pattern.
+
+
+5. find()
+Given an array of numbers, find the first number greater than 25. What does find return when nothing matches?
+Given an array of user objects with id, name and age, find the user with a specific id and print their name safely (handle the case where no user is found).
+Given an array of products with price and inStock, find the first product that is in stock and costs less than 500.
+Test an array in which several elements match the condition. Confirm that only the first match is returned, then explain how this differs from filter.
+Build a small login check: given an array of { username, password } objects and input credentials, use find to decide whether the login succeeds. Also compare find with findIndex and indexOf for the same task.
+
+
+6. includes()
+Check whether a given fruit exists in an array of fruit names. Test with an item that exists and one that doesn't.
+Test whether includes is case-sensitive using "Apple" and "apple". Then write a case-insensitive version.
+Use includes with its optional second argument (start index) and observe how the result changes.
+Try includes on an array of objects, searching for an object that looks identical to one in the array. Explain the result (hint: reference vs value). Then use a different method to solve the problem properly.
+Remove duplicates from an array: loop through the input, and add each element to a new array only if includes says it isn't already there. Also check NaN with includes versus indexOf and note the difference.
+
+
+7. some()
+Given an array of numbers, check whether at least one is negative.
+Given an array of students with marks, check whether at least one student failed (marks below 35).
+Given a cart of products, check whether any product is out of stock, and use this to decide whether to show a "Cannot checkout" message.
+Check what some returns on an empty array. Then compare the behaviour with every on an empty array and explain the result.
+Given a list of required permissions and a user's permission list, use some (together with includes) to check whether the user has at least one of the required permissions. Then think about how you would check that they have all of them.
