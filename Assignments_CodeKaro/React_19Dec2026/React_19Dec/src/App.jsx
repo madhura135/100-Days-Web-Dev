@@ -2,17 +2,20 @@ import Header from './Header';
 import MainContent from './MainContent';
 import Footer from './Footer';
 
-function App(){
+function App() {
 
      return (
-      <>
-          <Header></Header>
+          <>
+               <Header></Header>
 
-          <MainContent></MainContent>
+               <MainContent></MainContent>
 
-          <Footer></Footer>
-          <h1>Hey i m breaking the rule !!!!!!!...........................</h1>
-      </>
+               <Footer></Footer>
+               <p class="font-bold caret-emerald-500 text-8xl underline decoration-1">
+                    Hey i m breaking the rule !!!!!!!...........................
+               </p>
+
+          </>
      );
 
 }
