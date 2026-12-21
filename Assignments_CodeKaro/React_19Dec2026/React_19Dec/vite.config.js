@@ -8,4 +8,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  server: {
+    open: true, // Automatically opens in your default browser (Chrome)
+  },
 })
