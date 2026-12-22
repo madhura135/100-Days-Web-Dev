@@ -26,9 +26,21 @@ const cart = [
 ];
 
 // Add an item with push
-
-
+cart.push({
+    id:104,
+    name:'Lipstick',
+    price:899,
+    quantity:2,
+    inStock:true
+})
+let newCart=[...cart];
+console.log(cart);
 //remove the last with pop
+
+cart.pop()
+console.log(cart);
 
 
 //create an updated copy with a new item using spread
+console.log("This is the new cart and copy of OG array")
+console.log(newCart);

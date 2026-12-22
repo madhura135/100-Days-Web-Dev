@@ -1,0 +1,2 @@
+Make a shallow copy of an array of objects. Change one object's property through the copy and check the original array. 
+Then push a new item into the copy and check again. Explain why one affects the original and the other doesn't.
