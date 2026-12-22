@@ -9,3 +9,6 @@ let obj1={
         pincode:876554,
     }
 }
+
+let newObjCopy={...obj1}
+
