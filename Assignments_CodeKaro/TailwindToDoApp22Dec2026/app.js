@@ -1,15 +1,21 @@
-const addBtn = document.getElementById("addBtn");
-const taskInput = document.getElementById("taskInput"); // 1. Grab the element only
+const addBtn = document.getElementById('addBtn');
+const taskInput = document.getElementById('taskInput');
+const taskCard = document.getElementById('taskCard');
+const taskText = document.getElementById('taskText');
 
 const tasksArray = [];
 
 function taskAdd() {
-  console.log("Add button Clicked.....");
-  tasksArray.push(taskInput.value); // 2. Read .value at the moment of the click
-  console.log(tasksArray);
+    if (taskInput.value.trim() === '') return; // Prevents empty tasks
 
-  taskInput.value = ""; // Optional: clears the input box after adding
+    tasksArray.push(taskInput.value);
+    
+    taskText.innerText = taskInput.value; // 1. Set the <p> text
+    taskCard.classList.remove('hidden');  // 2. Make the div visible
+    
+    taskInput.value = ''; // Clear input
 }
+
 
 function taskDelete() {
   console.log("Delete btn clicked....");
