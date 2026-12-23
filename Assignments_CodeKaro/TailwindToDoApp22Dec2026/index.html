@@ -17,29 +17,65 @@
      4.Delete task
      5.Add checkbox and if it is ticked then strike through the task name
       -->
+    <div class="w-98vw h-95vw mt-1 p-10 flex flex-row">
 
-    <header class="mt-24 ml-20">
+        <div class="w-49vw h-47vw mt-1 p-10 flex flex-col">
 
-        <p class="text-6xl inline-block text-shadow-sm text-shadow-blue-500">To do List</p>
+            <header class="ml-10">
 
-        <p class="mt-1 text-2xl">
-            One task at a time, one step closer to your goals.
-            <img src="goal.png" alt="goal" class="inline w-7.5 h-8 align-text-bottom">
-        </p>
+                <p class="text-6xl inline-block text-shadow-sm text-shadow-blue-500">To do List</p>
 
-
-    </header>
-
-    <main class=" mt-9 ml-20 pt-1.5 pl-1 pr-1  w-2xl h-48 border border-black rounded-2xl shadow shadow-blue-500">
-
-        <input type="text" autofocus placeholder="Write your task here..."
-            class="ml-11 w-lg bg-transparent border-0 border-b-2 border-slate-300
-             focus:border-amber-500 focus:outline-none px-1 py-2 text-slate-800 placeholder:text-slate-400" />
-             <span class="ml-2 mt-2.5"><button class="p-1 h-7 w-9 text-sm text-black bg-blue-300 border-none
-              rounded-sm hover:bg-blue-500">Add</button></span>
+                <p class="mt-1 text-2xl">
+                    One task at a time, one step closer to your goals.
+                    <img src="goal.png" alt="goal" class="inline w-7.5 h-8 align-text-bottom">
+                </p>
 
 
-    </main>
+            </header>
+
+            <main class=" mt-9 ml-5 pt-1.5 pl-1 pb-3 pr-1 flex flex-row items-center w-fit h-auto 
+    border border-black rounded-2xl shadow shadow-blue-500">
+
+
+                <span class="ml-2 "><input type="checkbox" id="agree" name="agree" value="yes" class="mr-0 w-7 h-7
+         accent-green-600 cursor-pointer"></span>
+
+                <input type="text" autofocus placeholder="Write your task here..." id="taskInput" class="ml-3 w-lg bg-transparent border-0 border-b-2 border-slate-300
+             focus:border-amber-500 focus:outline-none p-0 text-slate-800 placeholder:text-slate-400" />
+
+                <span class="ml-2"><img src="calendar.png" class="p-1 h-9 w-9 mt-3.5 inline-block"></span>
+
+                <span class="ml-2 mr-12"><button id="addBtn" class="p-1 h-7 w-9 mt-3.5 text-sm text-black bg-blue-300 border-none
+              rounded-sm hover:bg-blue-500" onclick="taskAdd()">Add</button>
+                </span>
+
+
+            </main>
+
+        </div>
+
+        <div id="taskList" class="w-fit h-fit mt-1 border border-blue-400">
+
+            <div class=" mt-9 ml-5 pt-1.5 pl-1 pb-3 pr-1 flex flex-row items-center w-fit h-auto 
+                             border border-black rounded-2xl shadow shadow-blue-500">
+                <p class="p-1 pr-3">To complete JS</p> 
+                
+                <span class="m-1">
+                    <img id="UpdateBtn" onclick="taskUpdate()"
+                        class="w-5 h-4" src="pencil.png" alt="UpdateBtn">
+                </span>
+
+                <span class="m-1">
+                    <img id="deleteBtn" onclick="taskDelete()" class="w-5 h-5"
+                        src="trash-bin.png" alt="deleteBtn">
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </div>
 
 
     <script src="app.js"></script>
