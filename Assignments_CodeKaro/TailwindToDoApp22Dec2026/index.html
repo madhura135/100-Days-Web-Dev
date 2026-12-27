@@ -37,8 +37,7 @@
     border border-black rounded-2xl shadow shadow-blue-500">
 
 
-                <span class="ml-2 "><input type="checkbox" id="agree" name="agree" value="yes" class="mr-0 w-7 h-7
-         accent-green-600 cursor-pointer"></span>
+
 
                 <input type="text" autofocus placeholder="Write your task here..." id="taskInput" class="ml-3 w-lg bg-transparent border-0 border-b-2 border-slate-300
              focus:border-amber-500 focus:outline-none p-0 text-slate-800 placeholder:text-slate-400" />
@@ -54,26 +53,29 @@
 
         </div>
 
-        <div id="taskList" class="w-fit h-fit mt-1 border border-blue-400">
+             <div id="taskList" class="w-fit h-fit mt-1 border border-blue-400">
 
-            <div id="taskCard" class="mt-9 ml-5 pt-1.5 pl-1 pb-3 pr-1 flex flex-row items-center w-fit h-auto 
+                <div id="taskCard" class="mt-9 ml-5 pt-1.5 pl-1 pb-3 pr-1 flex flex-row items-center w-fit h-auto 
                              border border-black rounded-2xl shadow shadow-blue-500 hidden">
-                <p class="p-1 pr-3" id="taskText"></p> 
-                
-                <span class="m-1">
-                    <img id="UpdateBtn" onclick="taskUpdate()"
-                        class="w-5 h-4" src="pencil.png" alt="UpdateBtn">
-                </span>
 
-                <span class="m-1">
-                    <img id="deleteBtn" onclick="taskDelete()" class="w-5 h-5"
-                        src="trash-bin.png" alt="deleteBtn">
-                </span>
+                  <span class="ml-2 ">
+                    <input type="checkbox" id="agree" name="agree" value="yes" class="mr-0 w-7 h-7
+                             accent-green-600 cursor-pointer" id="checkBox">
+                  </span>
+
+                        <p class="p-1 pr-3" id="taskText"></p>
+
+                        <span class="m-1">
+                             <img id="UpdateBtn" onclick="taskUpdate()" class="w-5 h-4" src="pencil.png" alt="UpdateBtn">
+                        </span>
+
+                        <span class="m-1">
+                            <img id="deleteBtn" onclick="taskDelete()" class="w-5 h-5" src="trash-bin.png" alt="deleteBtn">
+                        </span>
+
+                </div>
 
             </div>
-
-
-        </div>
 
     </div>
 
