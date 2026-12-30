@@ -1,0 +1,1 @@
+Write a comparison table (on paper) of spread, Object.assign, JSON method and structuredClone covering: copies nested objects independently?, keeps functions?, keeps dates?, and when you would choose each.
